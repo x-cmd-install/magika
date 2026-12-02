@@ -14,11 +14,11 @@ x install magika
 
 ## Code insight
 
-Total: **80,299** lines of code across **221** files in the top 5 languages.
+Total: **81,078** lines of code across **222** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 33,774 | 1,516 | 2,828 | 94 |
+| Rust | 34,553 | 1,602 | 2,925 | 95 |
 | Json | 29,901 | 0 | 0 | 50 |
 | Python | 6,938 | 542 | 969 | 26 |
 | Yaml | 3,008 | 32 | 502 | 5 |
@@ -30,8 +30,8 @@ Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cli/v2.0.0-rc.0` (2026-04-24)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-02
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 18,886 · **Forks**: 1,190 · **Open issues**: 677 · **Contributors**: 58
+- **Stars**: 18,899 · **Forks**: 1,190 · **Open issues**: 677 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 629 · **Open PRs**: 50 · **Closed issues**: 556 · **Open issues**: 121 · **Commits**: 2032
+- **Releases**: 16 · **Merged PRs**: 630 · **Open PRs**: 49 · **Closed issues**: 556 · **Open issues**: 121 · **Commits**: 2033
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 36 | 18 | 4 | 4 | 39 |
-| last60d | 2026-10-02 | 1 | 76 | 20 | 17 | 9 | 108 |
-| 90d | 2026-09-02 | 1 | 122 | 27 | 35 | 15 | 175 |
-| last180d | 2026-06-04 | 1 | 135 | 31 | 36 | 22 | 194 |
-| 360d | 2025-12-06 | 5 | 191 | 48 | 60 | 34 | 262 |
-| last720d | 2024-12-11 | 16 | 395 | 50 | 161 | 74 | 1047 |
+| 30d | 2026-11-02 | 1 | 37 | 17 | 4 | 4 | 40 |
+| last60d | 2026-10-03 | 1 | 77 | 19 | 17 | 9 | 109 |
+| 90d | 2026-09-03 | 1 | 123 | 25 | 35 | 15 | 176 |
+| last180d | 2026-06-05 | 1 | 136 | 30 | 36 | 22 | 195 |
+| 360d | 2025-12-07 | 5 | 192 | 47 | 60 | 34 | 263 |
+| last720d | 2024-12-12 | 16 | 396 | 49 | 161 | 74 | 1047 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:32:58Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:45:53Z._
