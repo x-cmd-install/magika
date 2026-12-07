@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: magika
+  visiblename: magika
+  version: 0.6.1
+  origversion: null
+  status: outdated
+  summary: 'Magika: Detect file content types with deep learning'
+  maintainers:
+    - mihaimaruseac@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: magika
@@ -71,17 +82,6 @@
     - mihaimaruseac@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: magika
-  visiblename: magika
-  version: 0.6.1
-  origversion: null
-  status: outdated
-  summary: 'Magika: Detect file content types with deep learning'
-  maintainers:
-    - mihaimaruseac@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: magika
   visiblename: magika
@@ -97,6 +97,17 @@
   srcname: magika
   visiblename: magika
   version: 1.0.2
+  origversion: null
+  status: outdated
+  summary: Detect file content types with deep learning
+  maintainers:
+    - mihaimaruseac@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: magika
+  visiblename: magika
+  version: 1.0.3
   origversion: null
   status: outdated
   summary: Detect file content types with deep learning
