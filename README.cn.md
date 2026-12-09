@@ -48,22 +48,22 @@ x install magika
 
 ## 流行度
 
-- **Star**: 18,911 · **Fork**: 1,192 · **开放 issue**: 678 · **贡献者**: 58
+- **Star**: 18,916 · **Fork**: 1,193 · **开放 issue**: 679 · **贡献者**: 58
 
 ## 累计统计
 
-- **发布数**: 17 · **已合并 PR**: 632 · **开放 PR**: 49 · **已关闭 issue**: 557 · **开放 issue**: 121 · **提交数**: 2035
+- **发布数**: 17 · **已合并 PR**: 632 · **开放 PR**: 51 · **已关闭 issue**: 557 · **开放 issue**: 122 · **提交数**: 2035
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 24 | 16 | 5 | 4 | 20 |
-| last60d | 2026-10-09 | 2 | 72 | 17 | 15 | 8 | 102 |
-| 90d | 2026-09-09 | 2 | 118 | 23 | 31 | 14 | 151 |
-| last180d | 2026-06-11 | 2 | 135 | 30 | 36 | 22 | 192 |
-| 360d | 2025-12-13 | 6 | 194 | 47 | 60 | 34 | 265 |
-| last720d | 2024-12-18 | 17 | 398 | 49 | 159 | 73 | 1046 |
+| 30d | 2026-11-09 | 2 | 21 | 17 | 1 | 3 | 20 |
+| last60d | 2026-10-10 | 2 | 72 | 18 | 15 | 8 | 102 |
+| 90d | 2026-09-10 | 2 | 116 | 24 | 31 | 14 | 151 |
+| last180d | 2026-06-12 | 2 | 135 | 31 | 36 | 22 | 192 |
+| 360d | 2025-12-14 | 6 | 194 | 49 | 60 | 35 | 265 |
+| last720d | 2024-12-19 | 17 | 398 | 51 | 159 | 74 | 1046 |
 
 ## Release 资产
 
@@ -86,6 +86,16 @@ x install magika
 | [magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/google/magika/releases/download/cli/v1.1.0/magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
 | [sha256.sum](https://github.com/google/magika/releases/download/cli/v1.1.0/sha256.sum) | 429 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/magika) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.1.0` | ✅ latest |
+| Nix unstable | `1.0.3` | ⚠️ outdated |
+| Alpine edge | `1.1.0` | ✅ latest |
+
 ## 改进这些数据
 
 magika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `magika` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +105,4 @@ magika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T13:32:02Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:33:39Z._

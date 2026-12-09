@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,911 · **Forks**: 1,192 · **Open issues**: 678 · **Contributors**: 58
+- **Stars**: 18,916 · **Forks**: 1,193 · **Open issues**: 679 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 632 · **Open PRs**: 49 · **Closed issues**: 557 · **Open issues**: 121 · **Commits**: 2035
+- **Releases**: 17 · **Merged PRs**: 632 · **Open PRs**: 51 · **Closed issues**: 557 · **Open issues**: 122 · **Commits**: 2035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 24 | 16 | 5 | 4 | 20 |
-| last60d | 2026-10-09 | 2 | 72 | 17 | 15 | 8 | 102 |
-| 90d | 2026-09-09 | 2 | 118 | 23 | 31 | 14 | 151 |
-| last180d | 2026-06-11 | 2 | 135 | 30 | 36 | 22 | 192 |
-| 360d | 2025-12-13 | 6 | 194 | 47 | 60 | 34 | 265 |
-| last720d | 2024-12-18 | 17 | 398 | 49 | 159 | 73 | 1046 |
+| 30d | 2026-11-09 | 2 | 21 | 17 | 1 | 3 | 20 |
+| last60d | 2026-10-10 | 2 | 72 | 18 | 15 | 8 | 102 |
+| 90d | 2026-09-10 | 2 | 116 | 24 | 31 | 14 | 151 |
+| last180d | 2026-06-12 | 2 | 135 | 31 | 36 | 22 | 192 |
+| 360d | 2025-12-14 | 6 | 194 | 49 | 60 | 35 | 265 |
+| last720d | 2024-12-19 | 17 | 398 | 51 | 159 | 74 | 1046 |
 
 ## Release assets
 
@@ -86,6 +86,16 @@ Lowest-scoring checks:
 | [magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/google/magika/releases/download/cli/v1.1.0/magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
 | [sha256.sum](https://github.com/google/magika/releases/download/cli/v1.1.0/sha256.sum) | 429 B | `other` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/magika). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.1.0` | ✅ latest |
+| Nix unstable | `1.0.3` | ⚠️ outdated |
+| Alpine edge | `1.1.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `magika` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +105,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:32:00Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:33:37Z._
