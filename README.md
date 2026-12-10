@@ -14,25 +14,25 @@ x install magika
 
 ## Code insight
 
-Total: **81,090** lines of code across **222** files in the top 5 languages.
+Total: **86,860** lines of code across **224** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 34,565 | 1,602 | 2,925 | 95 |
-| Json | 29,901 | 0 | 0 | 50 |
-| Python | 6,938 | 542 | 969 | 26 |
+| Rust | 40,247 | 1,733 | 3,072 | 97 |
+| Json | 29,905 | 0 | 0 | 50 |
+| Python | 6,938 | 545 | 969 | 26 |
 | Yaml | 3,008 | 32 | 502 | 5 |
 | TypeScript | 2,551 | 588 | 233 | 46 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.5 / 10**
+Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
 - **Binary-Artifacts** (0/10) — binaries present in source code
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cli/v2.0.0-rc.1` (2026-04-24)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-10
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 18,916 · **Forks**: 1,193 · **Open issues**: 679 · **Contributors**: 58
+- **Stars**: 18,919 · **Forks**: 1,193 · **Open issues**: 679 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 632 · **Open PRs**: 51 · **Closed issues**: 557 · **Open issues**: 122 · **Commits**: 2035
+- **Releases**: 17 · **Merged PRs**: 636 · **Open PRs**: 50 · **Closed issues**: 557 · **Open issues**: 122 · **Commits**: 2045
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 21 | 17 | 1 | 3 | 20 |
-| last60d | 2026-10-10 | 2 | 72 | 18 | 15 | 8 | 102 |
-| 90d | 2026-09-10 | 2 | 116 | 24 | 31 | 14 | 151 |
-| last180d | 2026-06-12 | 2 | 135 | 31 | 36 | 22 | 192 |
-| 360d | 2025-12-14 | 6 | 194 | 49 | 60 | 35 | 265 |
-| last720d | 2024-12-19 | 17 | 398 | 51 | 159 | 74 | 1046 |
+| 30d | 2026-11-10 | 2 | 20 | 16 | 1 | 3 | 25 |
+| last60d | 2026-10-11 | 2 | 76 | 17 | 15 | 8 | 107 |
+| 90d | 2026-09-11 | 2 | 119 | 23 | 31 | 14 | 156 |
+| last180d | 2026-06-13 | 2 | 139 | 30 | 36 | 22 | 197 |
+| 360d | 2025-12-15 | 6 | 198 | 48 | 60 | 35 | 270 |
+| last720d | 2024-12-20 | 17 | 402 | 50 | 159 | 74 | 1056 |
 
 ## Release assets
 
@@ -86,16 +86,6 @@ Lowest-scoring checks:
 | [magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/google/magika/releases/download/cli/v1.1.0/magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
 | [sha256.sum](https://github.com/google/magika/releases/download/cli/v1.1.0/sha256.sum) | 429 B | `other` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/magika). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.1.0` | ✅ latest |
-| Nix unstable | `1.0.3` | ⚠️ outdated |
-| Alpine edge | `1.1.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `magika` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +95,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:33:37Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:41:10Z._
