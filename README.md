@@ -14,24 +14,24 @@ x install magika
 
 ## Code insight
 
-Total: **86,861** lines of code across **224** files in the top 5 languages.
+Total: **89,397** lines of code across **224** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 40,247 | 1,733 | 3,072 | 97 |
+| Rust | 42,520 | 1,785 | 3,277 | 97 |
 | Json | 29,905 | 0 | 0 | 50 |
-| Python | 6,939 | 545 | 969 | 26 |
-| Yaml | 3,008 | 32 | 502 | 5 |
-| TypeScript | 2,551 | 588 | 233 | 46 |
+| Python | 6,968 | 545 | 969 | 26 |
+| Yaml | 3,182 | 32 | 531 | 5 |
+| TypeScript | 2,609 | 588 | 233 | 46 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.4 / 10**
+Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `cli/v2.0.0-rc.1` (2026-04-24)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 18,923 · **Forks**: 1,195 · **Open issues**: 680 · **Contributors**: 56
+- **Stars**: 18,928 · **Forks**: 1,196 · **Open issues**: 680 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 638 · **Open PRs**: 51 · **Closed issues**: 557 · **Open issues**: 123 · **Commits**: 2049
+- **Releases**: 17 · **Merged PRs**: 641 · **Open PRs**: 49 · **Closed issues**: 557 · **Open issues**: 123 · **Commits**: 2067
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 17 | 15 | 1 | 3 | 13 |
-| last60d | 2026-10-15 | 2 | 71 | 18 | 14 | 8 | 96 |
-| 90d | 2026-09-15 | 2 | 112 | 20 | 30 | 13 | 147 |
-| last180d | 2026-06-17 | 2 | 141 | 31 | 36 | 23 | 198 |
-| 360d | 2025-12-19 | 6 | 200 | 49 | 59 | 35 | 272 |
-| last720d | 2024-12-24 | 17 | 403 | 51 | 159 | 75 | 1058 |
+| 30d | 2026-11-15 | 2 | 17 | 12 | 1 | 3 | 22 |
+| last60d | 2026-10-16 | 2 | 74 | 16 | 14 | 8 | 108 |
+| 90d | 2026-09-16 | 2 | 115 | 18 | 30 | 13 | 159 |
+| last180d | 2026-06-18 | 2 | 144 | 29 | 36 | 23 | 210 |
+| 360d | 2025-12-20 | 6 | 203 | 47 | 59 | 35 | 284 |
+| last720d | 2024-12-25 | 17 | 406 | 49 | 159 | 75 | 1075 |
 
 ## Release assets
 
@@ -86,16 +86,6 @@ Lowest-scoring checks:
 | [magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/google/magika/releases/download/cli/v1.1.0/magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
 | [sha256.sum](https://github.com/google/magika/releases/download/cli/v1.1.0/sha256.sum) | 429 B | `other` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/magika). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.1.0` | ✅ latest |
-| Nix unstable | `1.0.3` | ⚠️ outdated |
-| Alpine edge | `1.1.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `magika` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +95,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:16:16Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:23:06Z._

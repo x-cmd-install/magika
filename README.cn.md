@@ -14,24 +14,24 @@ x install magika
 
 ## 代码洞察
 
-合计: **86,861** 行代码（覆盖前 5 种语言、共 **224** 个文件）。
+合计: **89,397** 行代码（覆盖前 5 种语言、共 **224** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 40,247 | 1,733 | 3,072 | 97 |
+| Rust | 42,520 | 1,785 | 3,277 | 97 |
 | Json | 29,905 | 0 | 0 | 50 |
-| Python | 6,939 | 545 | 969 | 26 |
-| Yaml | 3,008 | 32 | 502 | 5 |
-| TypeScript | 2,551 | 588 | 233 | 46 |
+| Python | 6,968 | 545 | 969 | 26 |
+| Yaml | 3,182 | 32 | 531 | 5 |
+| TypeScript | 2,609 | 588 | 233 | 46 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.4 / 10**
+总评分: **6.5 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
@@ -43,27 +43,27 @@ x install magika
 ## 发布
 
 - **最新版本**: `cli/v2.0.0-rc.1` (2026-04-24)
-- **最近提交**: 2026-12-11
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 18,923 · **Fork**: 1,195 · **开放 issue**: 680 · **贡献者**: 56
+- **Star**: 18,928 · **Fork**: 1,196 · **开放 issue**: 680 · **贡献者**: 56
 
 ## 累计统计
 
-- **发布数**: 17 · **已合并 PR**: 638 · **开放 PR**: 51 · **已关闭 issue**: 557 · **开放 issue**: 123 · **提交数**: 2049
+- **发布数**: 17 · **已合并 PR**: 641 · **开放 PR**: 49 · **已关闭 issue**: 557 · **开放 issue**: 123 · **提交数**: 2067
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 17 | 15 | 1 | 3 | 13 |
-| last60d | 2026-10-15 | 2 | 71 | 18 | 14 | 8 | 96 |
-| 90d | 2026-09-15 | 2 | 112 | 20 | 30 | 13 | 147 |
-| last180d | 2026-06-17 | 2 | 141 | 31 | 36 | 23 | 198 |
-| 360d | 2025-12-19 | 6 | 200 | 49 | 59 | 35 | 272 |
-| last720d | 2024-12-24 | 17 | 403 | 51 | 159 | 75 | 1058 |
+| 30d | 2026-11-15 | 2 | 17 | 12 | 1 | 3 | 22 |
+| last60d | 2026-10-16 | 2 | 74 | 16 | 14 | 8 | 108 |
+| 90d | 2026-09-16 | 2 | 115 | 18 | 30 | 13 | 159 |
+| last180d | 2026-06-18 | 2 | 144 | 29 | 36 | 23 | 210 |
+| 360d | 2025-12-20 | 6 | 203 | 47 | 59 | 35 | 284 |
+| last720d | 2024-12-25 | 17 | 406 | 49 | 159 | 75 | 1075 |
 
 ## Release 资产
 
@@ -86,16 +86,6 @@ x install magika
 | [magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/google/magika/releases/download/cli/v1.1.0/magika-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 110 B | `native/linux/x64/glibc` |
 | [sha256.sum](https://github.com/google/magika/releases/download/cli/v1.1.0/sha256.sum) | 429 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/magika) 上共有 **13** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.1.0` | ✅ latest |
-| Nix unstable | `1.0.3` | ⚠️ outdated |
-| Alpine edge | `1.1.0` | ✅ latest |
-
 ## 改进这些数据
 
 magika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `magika` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -105,4 +95,4 @@ magika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:16:18Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:23:09Z._
