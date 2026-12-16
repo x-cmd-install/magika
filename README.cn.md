@@ -30,9 +30,9 @@ x install magika
 
 评分最低的几项:
 
-- **Binary-Artifacts** (0/10) — binaries present in source code
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Binary-Artifacts** (0/10) — binaries present in source code
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install magika
 
 ## 流行度
 
-- **Star**: 18,928 · **Fork**: 1,196 · **开放 issue**: 680 · **贡献者**: 56
+- **Star**: 18,927 · **Fork**: 1,195 · **开放 issue**: 680 · **贡献者**: 56
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install magika
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 17 | 12 | 1 | 3 | 22 |
-| last60d | 2026-10-16 | 2 | 74 | 16 | 14 | 8 | 108 |
-| 90d | 2026-09-16 | 2 | 115 | 18 | 30 | 13 | 159 |
-| last180d | 2026-06-18 | 2 | 144 | 29 | 36 | 23 | 210 |
-| 360d | 2025-12-20 | 6 | 203 | 47 | 59 | 35 | 284 |
-| last720d | 2024-12-25 | 17 | 406 | 49 | 159 | 75 | 1075 |
+| 30d | 2026-11-16 | 2 | 17 | 11 | 1 | 3 | 22 |
+| last60d | 2026-10-17 | 2 | 74 | 16 | 14 | 8 | 108 |
+| 90d | 2026-09-17 | 2 | 115 | 18 | 30 | 13 | 159 |
+| last180d | 2026-06-19 | 2 | 144 | 29 | 36 | 21 | 210 |
+| 360d | 2025-12-21 | 6 | 203 | 47 | 59 | 35 | 284 |
+| last720d | 2024-12-26 | 17 | 406 | 49 | 159 | 75 | 1075 |
 
 ## Release 资产
 
@@ -95,4 +95,4 @@ magika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:23:09Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:10:06Z._
