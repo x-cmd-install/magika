@@ -30,8 +30,8 @@ Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,941 · **Forks**: 1,199 · **Open issues**: 680 · **Contributors**: 56
+- **Stars**: 18,945 · **Forks**: 1,199 · **Open issues**: 680 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 10 | 10 | 1 | 3 | 19 |
-| last60d | 2026-10-23 | 2 | 66 | 17 | 14 | 8 | 97 |
-| 90d | 2026-09-23 | 2 | 110 | 19 | 26 | 13 | 150 |
-| last180d | 2026-06-25 | 2 | 143 | 30 | 36 | 21 | 210 |
-| 360d | 2025-12-27 | 6 | 203 | 48 | 58 | 35 | 284 |
-| last720d | 2025-01-01 | 17 | 403 | 50 | 158 | 75 | 1075 |
+| 30d | 2026-11-23 | 1 | 9 | 9 | 1 | 1 | 19 |
+| last60d | 2026-10-24 | 2 | 66 | 17 | 14 | 8 | 97 |
+| 90d | 2026-09-24 | 2 | 107 | 19 | 26 | 13 | 150 |
+| last180d | 2026-06-26 | 2 | 143 | 30 | 36 | 21 | 210 |
+| 360d | 2025-12-28 | 6 | 203 | 48 | 58 | 35 | 284 |
+| last720d | 2025-01-02 | 17 | 403 | 50 | 157 | 75 | 1075 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:41:23Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:11:44Z._
