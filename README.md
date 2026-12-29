@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,156 · **Forks**: 1,218 · **Open issues**: 681 · **Contributors**: 56
+- **Stars**: 19,161 · **Forks**: 1,220 · **Open issues**: 682 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 641 · **Open PRs**: 52 · **Closed issues**: 557 · **Open issues**: 124 · **Commits**: 2067
+- **Releases**: 17 · **Merged PRs**: 641 · **Open PRs**: 54 · **Closed issues**: 557 · **Open issues**: 125 · **Commits**: 2067
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 9 | 9 | 1 | 2 | 14 |
-| last60d | 2026-10-29 | 2 | 49 | 19 | 5 | 6 | 72 |
-| 90d | 2026-09-29 | 2 | 100 | 21 | 25 | 12 | 132 |
-| last180d | 2026-07-01 | 2 | 143 | 32 | 36 | 22 | 210 |
-| 360d | 2026-01-02 | 6 | 203 | 50 | 58 | 36 | 284 |
-| last720d | 2025-01-07 | 17 | 403 | 52 | 156 | 75 | 1075 |
+| 30d | 2026-11-29 | 1 | 9 | 11 | 1 | 3 | 0 |
+| last60d | 2026-10-30 | 2 | 49 | 21 | 5 | 7 | 0 |
+| 90d | 2026-09-30 | 2 | 95 | 23 | 22 | 13 | 0 |
+| last180d | 2026-07-02 | 2 | 143 | 34 | 36 | 23 | 0 |
+| 360d | 2026-01-03 | 6 | 203 | 52 | 58 | 37 | 0 |
+| last720d | 2025-01-08 | 17 | 403 | 54 | 155 | 75 | 1075 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for magika lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:37Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:53Z._
